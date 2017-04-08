@@ -28,7 +28,7 @@ Esta parte se tuvo que desarrollar usando un patron de diseño llamado Observer 
 * y el sujeto, que es el que dará la señal.
 
 En este caso particular nuestro sujeto sería una clase llamada Monstruo que representa a los monstruos en general; y el observador es un componente visual que al recibir una señal de muerte de un Monstruo mostrará el contador actualizado después de incrementarse en uno.
-Luego el trabajo de reflejar el cambio visual en el juego ya venía resuelto desde antes. Lo unico que se agregó
+Luego el trabajo de reflejar el cambio visual en el juego ya venía resuelto desde antes. Lo que se agregó
 fue al observador como componente del juego para que lo tenga en cuenta; a este componente se le llama Label.
 
 
