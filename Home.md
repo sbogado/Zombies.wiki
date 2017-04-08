@@ -1,4 +1,4 @@
-Zombies# 
+# Zombies 
 
 Es un juego de supervivencia en dos dimensiones visualizado desde arriba.
 Este personaje debe sobrevivir diferentes oleadas de monstruos y abominaciones, o al menos se intenta que lo sea.
