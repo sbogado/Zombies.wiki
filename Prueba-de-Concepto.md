@@ -31,7 +31,7 @@ En este caso particular nuestro sujeto sería una clase llamada Monstruo que rep
 Luego el trabajo de reflejar el cambio visual en el juego ya venía resuelto desde antes. Lo que se agregó
 fue al observador como componente del juego para que lo tenga en cuenta; a este componente se le llama Label.
 
-![Observer monstruos muertos](https://www.gliffy.com/go/publish/11930781)
+![Observer monstruos muertos](https://www.gliffy.com/go/share/image/sr6gk1ho285vj1o4fdm9.png?utm_medium=live-embed&utm_source=custom)
 
 ### Consideraciones
 
