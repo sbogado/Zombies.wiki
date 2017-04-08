@@ -23,7 +23,7 @@ el cual es una aplicación de escritorio desarrollada usando Swing de java.
 
 ### Monstruos Muertos
 
-Esta parte se tuvo que desarrollar usando un patron de diseño conocido llamado Observer que trata de dos partes:
+Esta parte se tuvo que desarrollar usando un patron de diseño llamado Observer que trata de dos partes:
 * El observador, el cual es el que estará a la espera de alguna clase de señal para realizar una accion.
 * y el sujeto, que es el que dará la señal.
 
