@@ -27,4 +27,16 @@ Esta parte se tuvo que desarrollar usando un patron de diseño conocido llamado 
 * El observador, el cual es el que estará a la espera de alguna clase de señal para realizar una accion.
 * y el sujeto, que es el que dará la señal.
 
-En este caso particular nuestro sujeto sería una clase llamada Monstruo que representa a los monstruos en general; y el observador es un componente visual que al recibir una señal de muerte de un Monstruo mostrará el contador actualizado despues de incrementarse en uno.
+En este caso particular nuestro sujeto sería una clase llamada Monstruo que representa a los monstruos en general; y el observador es un componente visual que al recibir una señal de muerte de un Monstruo mostrará el contador actualizado después de incrementarse en uno.
+Luego el trabajo de reflejar el cambio visual en el juego ya venía resuelto desde antes. Lo unico que se agregó
+fue al observador como componente del juego para que lo tenga en cuenta; a este componente se le llama Label.
+
+
+### Consideraciones
+
+En el camino surgieron dos bajas que hicieron que el trabajo demorara un poco:
+* El manejador de beans de Primefaces no encontraba las clases que se definían como beans con una anotación
+"@ManagedBean". Resulta que la estructura del proyecto no estaba de la manera que el framework esperaba; o sea que no solo bastaba con agregarle la anotación a la clase.
+
+* Como por primera vez se levantó una aplicación web usando el metodo mas básico que es ejecutando ./startup.sh ubicado en el tomcat/bin y no desde alguna herramienta integrada al IDE que uso para desarrollar (que en este caso es Eclipse), apareció la necesidad de investigar como funciona para poder trabajar con un Debug incluido.
+Concluye en que editando el archivo "catalina.sh" se puede habilitar el uso de debug sobre lo que se levanta en el Tomcat.
