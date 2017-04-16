@@ -12,7 +12,7 @@ Esto mismo se puede usar en un futuro para contar puntos por muerte de monstruo.
 Anteriormente se hizo un acondicionamiento del entorno de desarrollo donde se logró hacer funcionar una 
 aplicación web básica, la cual será el punto de entrada a nuestro juego.
 
-Para seguir un poco la linea de desarrollo del juego, también se usa Java para levantar el entorno web.
+Para seguir un poco la línea de desarrollo del juego, también se usa Java para levantar el entorno web.
 Como contenedor web se usa tomcat.
 Para la parte de visualización web se usa Primefaces, que es un framework sobre JSF. Es bastante simple
 y tiene buena documentación en https://www.primefaces.org/showcase/
@@ -20,6 +20,15 @@ y tiene buena documentación en https://www.primefaces.org/showcase/
 Una vez levantado el entorno se desarrolló la parte de simulado de login y un boton que hace andar el juego,
 el cual es una aplicación de escritorio desarrollada usando Swing de java.
 
+### Resumen de arquitectura del juego
+
+En el siguiente gráfico se podrá ver, a grandes rasgos, cómo se compone el juego con el que contamos para este trabajo.
+
+![diagrama zombies](https://cloud.githubusercontent.com/assets/3923762/25067919/42195a30-2228-11e7-917e-77f298d1a6db.png)
+
+Solamente se agregaron tres ejemplos de componentes pero existen muchos mas como Bala o Barricada.
+El método actualizar de una escena es llamado por el juego en cada ciclo de un while que perdura hasta que el usuario decida dejar de jugar.
+ 
 
 ### Monstruos Muertos
 
