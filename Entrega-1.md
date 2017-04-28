@@ -46,7 +46,7 @@ Estos "Daos" son DaoPlayer y DaoPlayerImpl, lo mismo para las demás clases.
 Las misiones fueron pensadas como el contador de muertes de monstruos de la prueba de concepto, usando Observer. Se crearon nuevas interfaces representado Observers y Subjects: TimeObserver, TimeSubject, MonsterObserver, MonsterSubject.
 La idea de estos es hacer implementar estas interfaces a los sujetos que queremos inspeccionar en caso de los "Subject" y a las misiones en caso de los "Observers". Para que nuestra mision pueda llevar la cuenta de cada muerte necesitamos asignarle a los "Monstruo" un MonsterSubject. Y para llevar la cuenta del tiempo transcurrido en el juego necesitamos asignarle a nuestra "ZombieScene" un TimeSubject, que es la que lleva la cuenta del tiempo dentro del juego. En cada ciclo estos "Subject" reportarán su estado a la misión y ésta calculará si la misión ha sido completada.
 
-![arquitectura missions](https://cloud.githubusercontent.com/assets/3923762/25549293/64cc9848-2c47-11e7-858e-8156fc997e08.png)
+![arquitectura missions](https://cloud.githubusercontent.com/assets/3923762/25549342/a714da62-2c47-11e7-8027-26df5427bdb3.png)
 
 
  
