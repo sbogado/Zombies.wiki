@@ -29,4 +29,6 @@ En caso de morir, el juego te indica que perdiste y puedes volver a seleccionar 
 
 ## Arquitectura
 
+Se han agregado nuevas tecnologías para poder persistir datos de nuestro juego. Estas tecnologías son Spring y Hibernate. Usando Spring podemos inyectar cómodamente un EntityManager en nuestro nuevo DaoGenericImpl, que es el que contiene lógica de persistencia genérica como "update","remove","create","genericSearchAll".
+Extendiendo esto tenemos nuevos "Daos" para manejar las recientemente agregadas clases Player,Mission y User.
 
