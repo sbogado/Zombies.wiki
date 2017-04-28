@@ -39,7 +39,7 @@ Estos "Daos" son DaoPlayer y DaoPlayerImpl, lo mismo para las demás clases.
     Una vez el controlador esté dentro del contexto puede llamar beans propios del contexto de Spring asignando a una propiedad la anotación @ManagedProperty. Esto se puede lograr usando un intermediario propio de Spring llamado SpringBeanFacesELResolver, que logra comunicar "Beans" generados entre ambas partes.
 
 
-Grafico!!!!
+![arquitectura completa](https://cloud.githubusercontent.com/assets/3923762/25548770/783f7c04-2c44-11e7-9025-89b139696e02.png)
 
 ### Arquitectura Misiones
 
