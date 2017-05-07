@@ -4,7 +4,7 @@
 
 ### Casos de uso
 
-![casos de uso entrega 1](https://cloud.githubusercontent.com/assets/3923762/25784039/0958c304-333d-11e7-9986-8459a0ae5e00.png)
+![casos de uso entrega 1](https://cloud.githubusercontent.com/assets/3923762/25784050/4ba25504-333d-11e7-8a78-b2c178701ad2.png)
 
 ### Login/Logout
 
