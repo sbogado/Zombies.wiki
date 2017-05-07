@@ -7,6 +7,10 @@ las cuales mostrarán o no un nombre de usuario cualquiera simulando una fase de
 También se busca agregar un contador de muertes de monstruos el cual cuenta 1 por cada muerte.
 Esto mismo se puede usar en un futuro para contar puntos por muerte de monstruo.
 
+## Casos de uso
+
+
+
 ### Login simulado
 
 Anteriormente se hizo un acondicionamiento del entorno de desarrollo donde se logró hacer funcionar una 
