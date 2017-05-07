@@ -52,6 +52,7 @@ La primer pantalla que se ve cuando se ingresa a la dirección web del juego est
 "new DesktopGameLauncher(new Zombies()).launch();"
 
 "new Zombies()" genera una instancia de nuestro juego al cual le asignamos los "Observers" que se mencionaron anteriormente y el "Player" que tiene asociado el usuario.
+Este botón solo se podrá ver si se ha seleccionado una "Misión", y solo responderá exitosamente si el usuario está logueado; ya que el usuario tiene asociado a su jugador el cual necesita para ir guardando su progreso.
 
  Además en el index.xhtml se llaman a inclusiones de otros archivos .xhtml, mediante un tag <ui:include>,  que contienen la visualización para cada caso de uso extra que se agrega.
 
