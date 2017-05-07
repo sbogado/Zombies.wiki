@@ -2,6 +2,10 @@
 
 ## Nuevos casos de uso:
 
+### Casos de uso
+
+![casos de uso entrega 1](https://cloud.githubusercontent.com/assets/3923762/25784039/0958c304-333d-11e7-9986-8459a0ae5e00.png)
+
 ### Login/Logout
 
 El usuario podrá presionar el botón login y se abrirá un formulario.
