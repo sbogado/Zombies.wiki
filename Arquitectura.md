@@ -42,3 +42,17 @@ Las misiones fueron pensadas como el contador de muertes de monstruos de la prue
 La idea de estos es hacer implementar estas interfaces a los sujetos que queremos inspeccionar en caso de los "Subject" y a las misiones en caso de los "Observers". Para que nuestra mision pueda llevar la cuenta de cada muerte necesitamos asignarle a los "Monstruo" un MonsterSubject. Y para llevar la cuenta del tiempo transcurrido en el juego necesitamos asignarle a nuestra "ZombieScene" un TimeSubject, que es la que lleva la cuenta del tiempo dentro del juego. En cada ciclo estos "Subject" reportarán su estado a la misión y ésta calculará si la misión ha sido completada.
 
 ![arquitectura missions](https://cloud.githubusercontent.com/assets/3923762/25549342/a714da62-2c47-11e7-8027-26df5427bdb3.png)
+
+### Pantalla Principal Web
+
+La parte web está implementada usando un framework llamado Primefaces. Este requiere que definamos archivos con extensión .xhtml para definir lo dentro lo que se mostrará al usuario.
+La primer pantalla que se ve cuando se ingresa a la dirección web del juego está contenida en un archivo llamado index.xhtml.
+    En index está contenido el botón para iniciar el Juego. El botón llama a un controlador llamado "GameStarterCtrl" el cual contiene la lógica para iniciar el juego mas o menos con el siguiente código:
+
+"new DesktopGameLauncher(new Zombies()).launch();"
+
+"new Zombies()" genera una instancia de nuestro juego al cual le asignamos los "Observers" que se mencionaron anteriormente y el "Player" que tiene asociado el usuario.
+
+ Además se llaman a inclusiones de otros archivos .xhtml, mediante un tag <ui:include>,  que contienen la visualización para cada caso de uso extra que se agrega.
+
+
