@@ -7,8 +7,9 @@ las cuales mostrarán o no un nombre de usuario cualquiera simulando una fase de
 También se busca agregar un contador de muertes de monstruos el cual cuenta 1 por cada muerte.
 Esto mismo se puede usar en un futuro para contar puntos por muerte de monstruo.
 
-## Casos de uso
+### Casos de uso
 
+![casos de uso concepto](https://cloud.githubusercontent.com/assets/3923762/25784027/d27513f6-333c-11e7-9ffd-b3b9dd55222c.png)
 
 
 ### Login simulado
