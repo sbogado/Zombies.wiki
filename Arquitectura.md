@@ -45,7 +45,7 @@ La idea de estos es hacer implementar estas interfaces a los sujetos que queremo
 
 ### Pantalla Principal Web
 
-La parte web está implementada usando un framework llamado Primefaces. Este requiere que definamos archivos con extensión .xhtml para definir lo dentro lo que se mostrará al usuario.
+La parte web está implementada usando un framework llamado Primefaces. Este requiere que definamos archivos con extensión .xhtml para definirlo dentro lo que se mostrará al usuario.
 La primer pantalla que se ve cuando se ingresa a la dirección web del juego está contenida en un archivo llamado index.xhtml.
     En index está contenido el botón para iniciar el Juego. El botón llama a un controlador llamado "GameStarterCtrl" el cual contiene la lógica para iniciar el juego mas o menos con el siguiente código:
 
