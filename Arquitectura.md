@@ -23,6 +23,19 @@ Estos "Daos" son DaoPlayer y DaoPlayerImpl, lo mismo para las demás clases.
 
 ![arquitectura completa](https://cloud.githubusercontent.com/assets/3923762/25548770/783f7c04-2c44-11e7-9025-89b139696e02.png)
 
+### Arquitectura Contador de Monstruos Muertos
+
+Esta parte se tuvo que desarrollar usando un patron de diseño llamado Observer que trata de dos partes:
+* El observador, el cual es el que estará a la espera de alguna clase de señal para realizar una accion.
+* y el sujeto, que es el que dará la señal.
+
+En este caso particular nuestro sujeto sería una clase llamada Monstruo que representa a los monstruos en general; y el observador es un componente visual que al recibir una señal de muerte de un Monstruo mostrará el contador actualizado después de incrementarse en uno.
+Luego el trabajo de reflejar el cambio visual en el juego ya venía resuelto desde antes. Lo que se agregó
+fue al observador como componente del juego para que lo tenga en cuenta; a este componente se le llama Label.
+
+![Observer monstruos muertos](https://www.gliffy.com/go/share/image/sr6gk1ho285vj1o4fdm9.png?utm_medium=live-embed&utm_source=custom)
+
+
 ### Arquitectura Misiones
 
 Las misiones fueron pensadas como el contador de muertes de monstruos de la prueba de concepto, usando Observer. Se crearon nuevas interfaces representado Observers y Subjects: TimeObserver, TimeSubject, MonsterObserver, MonsterSubject.
