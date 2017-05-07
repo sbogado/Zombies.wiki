@@ -1,1 +1,31 @@
 # Arquitectura
+
+## Resumen de arquitectura del juego
+
+En el siguiente gráfico se podrá ver, a grandes rasgos, cómo se compone el juego con el que contamos para este trabajo.
+
+![diagrama zombies](https://cloud.githubusercontent.com/assets/3923762/25067919/42195a30-2228-11e7-917e-77f298d1a6db.png)
+
+Solamente se agregaron tres ejemplos de componentes pero existen muchos mas como Bala o Barricada.
+El método actualizar de una escena es llamado por el juego en cada ciclo de un while que perdura hasta que el usuario decida dejar de jugar.
+
+## Arquitectura de Persistencia
+
+Se han agregado nuevas tecnologías para poder persistir datos de nuestro juego. Estas tecnologías son Spring y Hibernate. Usando Spring podemos inyectar cómodamente un EntityManager en nuestro nuevo DaoGenericImpl, que es el que contiene lógica de persistencia genérica como "update","remove","create","genericSearchAll".
+Extendiendo esto tenemos nuevos "Daos" para manejar las recientemente agregadas clases Player,Mission y User.
+Estos "Daos" son DaoPlayer y DaoPlayerImpl, lo mismo para las demás clases.
+    A su vez se agregaron Servicios para mantener la lógica externa a la persistencia, y que sirva de comunicación entre nuestra aplicación Web y nuestra capa de persitencia.
+    Las clases del modelo recien mencionadas como "Player" se interpretan por Hibernate mediante anotaciones como @Entity y las propias que mapean cada campo de una entidad como @Column.
+    Los "Daos" se marcan con @Repository y los "Services" se marcan con @Service. Esto hace que Spring genere "Beans" de ellos para poder inyectarlos donde se deseen. Junto a esto, está la lógica de manejo de "Beans" de Primefaces.
+    Para generar un "Bean" desde Primefaces se usa la anotación @ManagedBean; esto hace que un controlador forme parte del contexto de primefaces y así poder comunicarse con la vista.
+    Una vez el controlador esté dentro del contexto puede llamar beans propios del contexto de Spring asignando a una propiedad la anotación @ManagedProperty. Esto se puede lograr usando un intermediario propio de Spring llamado SpringBeanFacesELResolver, que logra comunicar "Beans" generados entre ambas partes.
+
+
+![arquitectura completa](https://cloud.githubusercontent.com/assets/3923762/25548770/783f7c04-2c44-11e7-9025-89b139696e02.png)
+
+### Arquitectura Misiones
+
+Las misiones fueron pensadas como el contador de muertes de monstruos de la prueba de concepto, usando Observer. Se crearon nuevas interfaces representado Observers y Subjects: TimeObserver, TimeSubject, MonsterObserver, MonsterSubject.
+La idea de estos es hacer implementar estas interfaces a los sujetos que queremos inspeccionar en caso de los "Subject" y a las misiones en caso de los "Observers". Para que nuestra mision pueda llevar la cuenta de cada muerte necesitamos asignarle a los "Monstruo" un MonsterSubject. Y para llevar la cuenta del tiempo transcurrido en el juego necesitamos asignarle a nuestra "ZombieScene" un TimeSubject, que es la que lleva la cuenta del tiempo dentro del juego. En cada ciclo estos "Subject" reportarán su estado a la misión y ésta calculará si la misión ha sido completada.
+
+![arquitectura missions](https://cloud.githubusercontent.com/assets/3923762/25549342/a714da62-2c47-11e7-8027-26df5427bdb3.png)
