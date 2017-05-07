@@ -53,6 +53,9 @@ La primer pantalla que se ve cuando se ingresa a la dirección web del juego est
 
 "new Zombies()" genera una instancia de nuestro juego al cual le asignamos los "Observers" que se mencionaron anteriormente y el "Player" que tiene asociado el usuario.
 
- Además se llaman a inclusiones de otros archivos .xhtml, mediante un tag <ui:include>,  que contienen la visualización para cada caso de uso extra que se agrega.
+ Además en el index.xhtml se llaman a inclusiones de otros archivos .xhtml, mediante un tag <ui:include>,  que contienen la visualización para cada caso de uso extra que se agrega.
 
+* missions-selector.xhtml: esta vista contiene el "carousel" de misiones que pude seleccionar el usuario.
+* login-header.xhtml: representa al panel superior de la pantalla principal. Contiene los botones de "Login", "Logout" y "Registración"
 
+Dentro de login-header.xhtml se incluyen dos "dialogs", que son las ventanitas que aprecen al querer loguearse o registrarse. Estos "dialogs" son: dialog-login.xhtml y dialog-registration.xhtml.  
