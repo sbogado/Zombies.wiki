@@ -57,6 +57,10 @@ Este botón solo se podrá ver si se ha seleccionado una "Misión", y solo respo
  Además en el index.xhtml se llaman a inclusiones de otros archivos .xhtml, mediante un tag <ui:include>,  que contienen la visualización para cada caso de uso extra que se agrega.
 
 * missions-selector.xhtml: esta vista contiene el "carousel" de misiones que puede seleccionar el usuario.
+Es manejado por "MissionsCtrl" el cual contendrá la misión seleccionada hasta que la inicialización del juego lo requiera.
+
 * login-header.xhtml: representa a la barra superior de la pantalla principal. Contiene los botones de "Login", "Logout" y "Registración"
 
 Dentro de login-header.xhtml se incluyen dos "dialogs", que son las ventanitas que aparecen al querer loguearse o registrarse. Estos "dialogs" son: dialog-login.xhtml y dialog-registration.xhtml.  
+Dentro de dialog-loging.xhtml se llama a un controlador llamado "AuthenticationCtrl" que contiene la lógica de autenticación en un método llamado "saveOperation()" que se dispara tras presionar el boton "Login".
+Lo mismo para el caso de dialog-registration.xhtml solo que se llama al controlador propio para esta "vista"  llamado "RegistrationCtrl".
