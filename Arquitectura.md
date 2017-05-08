@@ -65,7 +65,7 @@ Dentro de login-header.xhtml se incluyen dos "dialogs", que son las ventanitas q
 Dentro de dialog-loging.xhtml se llama a un controlador llamado "AuthenticationCtrl" que contiene la lógica de autenticación en un método llamado "saveOperation()" que se dispara tras presionar el boton "Login".
 Lo mismo para el caso de dialog-registration.xhtml solo que se llama al controlador propio para esta "vista"  llamado "RegistrationCtrl".
 
-## Diagrama de Componentes Web
+## Diagrama User Interface
 
 ![arquitectura web](https://cloud.githubusercontent.com/assets/3923762/25786801/26de697c-3371-11e7-94f4-4cdba59d403c.png)
 
