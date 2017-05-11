@@ -1,1 +1,21 @@
 # Entrega 2
+
+## Casos de uso
+
+![casos de uso entrega 2](https://cloud.githubusercontent.com/assets/3923762/25931355/38aac740-35e2-11e7-90f6-253960796792.png)
+
+### Login/Registración
+
+* Se ha modificado la manera en que se muestran los mensajes de validación de campos vacíos.
+Antes se mostraban los mensajes por defecto de Primefaces al validar un campo requerido "required=true".
+La solución fue agregar lo siguiente en cada campo:
+
+requiredMessage="Mensaje de validación" 
+
+* Se ha agregado una validación de email ingresado a la hora de registrarse. La validación se lleva a cabo
+antes de que se llame al método del controlador ligado al evento de click del boton.
+Para eso se usa un "Validator" propio de Primefaces, el cual se debe llamar de la sigueinte manera:
+
+<f:validator validatorId="emailvalidator"></f:validator>
+
+"emailvalidator" es el nombre de referencia del validador encargado de la tarea.
