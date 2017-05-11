@@ -23,3 +23,7 @@ Para eso se usa un "Validator" propio de Primefaces, el cual se debe llamar de l
 ![email validator](https://cloud.githubusercontent.com/assets/3923762/25932047/2cef46c0-35e6-11e7-9c4d-3b0060e6f18b.png)
 
 
+### Selección de Misión
+
+Al seleccionar misiones ahora te muestra si ya has completado esa misión con ese usuario.
+
