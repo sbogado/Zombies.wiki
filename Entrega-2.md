@@ -34,6 +34,10 @@ La idea de esto es poder generar misiones compuestas por varios tipos de misione
 
 ![composite mission](https://cloud.githubusercontent.com/assets/3923762/25934206/dc49fece-35f2-11e7-87a1-cf7dc656ec6d.png)
 
- 
+## Nivel de Jugador
+
+Se ha agregado nivel al jugador. Al conseguir cierta cantidad de experiencia por matar monstruos el jugador consigue subir de nivel el cual le brindará cierta cantidad de puntos de habilidad. Estos puntos de habilidad se podrán distribuir en diferentes aspectos del jugador para mejorarlos.
+
+
 
 
