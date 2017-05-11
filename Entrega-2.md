@@ -27,3 +27,13 @@ Para eso se usa un "Validator" propio de Primefaces, el cual se debe llamar de l
 
 Al seleccionar misiones ahora te muestra si ya has completado esa misión con ese usuario.
 
+## Arquitectura de Misión
+
+Hasta el momento las misiones se representaban con una clase llamada "Mission", ésta contenía la lógica de los diferentes tipos de misiones existentes. Ahora se ha migrado a una jerarquía con forma de "Composite".
+La idea de esto es poder generar misiones compuestas por varios tipos de misiones particulares para poder jugar con los objetivos a lograr.
+
+![composite mission](https://cloud.githubusercontent.com/assets/3923762/25934206/dc49fece-35f2-11e7-87a1-cf7dc656ec6d.png)
+
+ 
+
+
