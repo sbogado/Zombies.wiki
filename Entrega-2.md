@@ -26,6 +26,14 @@ Para eso se usa un "Validator" propio de Primefaces, el cual se debe llamar de l
 ### Selección de Misión
 
 Al seleccionar misiones ahora te muestra si ya has completado esa misión con ese usuario.
+Para esto se implementó una nueva clase intermedia a Player y Mission llamada PlayerMission.
+Esto se hizo para relacionar un jugador con una misión y, además, se aprovechó para guardar el estado
+entre ellos.
+La relación entre ellos está armada de la siguiente manera:
+-Player conoce muchos PlayerMission
+-PlayerMission conoce a una Mission.
+
+
 
 ## Mejora de Habilidades del Personaje
 
