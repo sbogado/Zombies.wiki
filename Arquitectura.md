@@ -43,6 +43,12 @@ La idea de estos es hacer implementar estas interfaces a los sujetos que queremo
 
 ![arquitectura missions](https://cloud.githubusercontent.com/assets/3923762/25549342/a714da62-2c47-11e7-8027-26df5427bdb3.png)
 
+### Mission como Composite
+
+Las misiones están implementadas usando el patron de diseño Composite de la siguiente manera:
+
+![composite mission](https://cloud.githubusercontent.com/assets/3923762/25934206/dc49fece-35f2-11e7-87a1-cf7dc656ec6d.png)
+
 ### Pantalla Principal Web
 
 La parte web está implementada usando un framework llamado Primefaces. Este requiere que definamos archivos con extensión .xhtml para definir dentro lo que se mostrará al usuario.
@@ -68,5 +74,4 @@ Lo mismo para el caso de dialog-registration.xhtml solo que se llama al controla
 ## Diagrama User Interface
 
 ![arquitectura web](https://cloud.githubusercontent.com/assets/3923762/26024060/cb8bb1be-379f-11e7-974b-c022ff7ee4a1.png)
-
 
