@@ -2,7 +2,7 @@
 
 ## Casos de uso
 
-![casos de uso entrega 2](https://cloud.githubusercontent.com/assets/3923762/25931355/38aac740-35e2-11e7-90f6-253960796792.png)
+![casos de uso entrega 2](https://cloud.githubusercontent.com/assets/3923762/26023738/65b52e52-3799-11e7-90d4-db90f704e67a.png)
 
 ### Login/Registración
 
@@ -37,7 +37,6 @@ La idea de esto es poder generar misiones compuestas por varios tipos de misione
 ## Nivel de Jugador
 
 Se ha agregado nivel al jugador. Al conseguir cierta cantidad de experiencia por matar monstruos el jugador consigue subir de nivel el cual le brindará cierta cantidad de puntos de habilidad. Estos puntos de habilidad se podrán distribuir en diferentes aspectos del jugador para mejorarlos.
-
 
 
 
