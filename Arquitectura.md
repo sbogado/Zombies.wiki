@@ -65,6 +65,8 @@ Este botón solo se podrá ver si se ha seleccionado una "Misión", y solo respo
 * missions-selector.xhtml: esta vista contiene el "carousel" de misiones que puede seleccionar el usuario.
 Es manejado por "MissionsCtrl" el cual contendrá la misión seleccionada hasta que la inicialización del juego lo requiera.
 
+* skill-points-manager.xhtml: contiene los sumadores de puntos de habilidad para las diferentes características del jugador.
+
 * login-header.xhtml: representa a la barra superior de la pantalla principal. Contiene los botones de "Login", "Logout" y "Registración"
 
 Dentro de login-header.xhtml se incluyen dos "dialogs", que son las ventanitas que aparecen al querer loguearse o registrarse. Estos "dialogs" son: dialog-login.xhtml y dialog-registration.xhtml.  
