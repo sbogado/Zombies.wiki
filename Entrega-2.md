@@ -33,6 +33,11 @@ Se agregó una nueva funcionalidad que permite al usuario usar los puntos ganado
 Para lograr esto se extendió un poco mas la clase "Player" con características y un dato llamado "skillPoints" que representa la cantidad de puntos restantes de habilidad para distribuir.
 Los puntos que consigue el personaje están ligados al nivel que alcanza y para llegar a un nuevo nivel necesita adquirir experiencia matando monstruos, la cual también está ligada a cada nivel en particular.
 Que esté ligado significa que el propio nivel decidirá cuánta experiencia o cuántos puntos de habilidad de consiguen.
+El nivel está representado por una clase llamada "PlayerLevel" la cual estará contenida dentro del Player.
+La manera en que un Player sabe cuando cambiar de un PlayerLevel a su siguiente queda delegado en el servicio PlayerServiceImpl.
+
+![custom update player service](https://cloud.githubusercontent.com/assets/3923762/26023927/55c225aa-379d-11e7-9f11-7e080f3db069.png)
+
 
 ## Arquitectura de Misión
 
@@ -44,6 +49,5 @@ La idea de esto es poder generar misiones compuestas por varios tipos de misione
 ## Nivel de Jugador
 
 Se ha agregado nivel al jugador. Al conseguir cierta cantidad de experiencia por matar monstruos el jugador consigue subir de nivel el cual le brindará cierta cantidad de puntos de habilidad. Estos puntos de habilidad se podrán distribuir en diferentes aspectos del jugador para mejorarlos.
-
 
 
