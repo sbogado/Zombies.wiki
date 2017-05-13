@@ -46,6 +46,10 @@ La manera en que un Player sabe cuando cambiar de un PlayerLevel a su siguiente 
 
 ![custom update player service](https://cloud.githubusercontent.com/assets/3923762/26023927/55c225aa-379d-11e7-9f11-7e080f3db069.png)
 
+### Relacion Player y PlayerLevel
+
+![playerlevel](https://cloud.githubusercontent.com/assets/3923762/26024355/f2ed25f2-37a5-11e7-858b-da9432463787.png)
+
 
 Así como el contador de muerte, también se hizo el sumador de experiencia por muerte de monstruo.
 A cada monstruo se le pasa un observador que espera el aviso de muerte. Por cada aviso de muerte el observador sumará cierta cantidad de experiencia dependiendo del monstruo que le avise. Esta experiencia se acumula en el observador y se atribuye al jugador una vez este último haya completado la misión. En caso de morir se desechará toda la experiencia acumulada. 
