@@ -9,7 +9,7 @@
 ### Login/Logout
 
 El usuario podrá presionar el botón login y se abrirá un formulario.
-En este debe completar Nombre de usuario y Contraseña. Si el usuario existe con esos datos
+En éste debe completar Nombre de usuario y Contraseña. Si el usuario existe con esos datos
 se obtendrá un User junto con un Player asociado.
 Este Player representa el estado del jugador a lo largo de su historia dentro del juego.
 
