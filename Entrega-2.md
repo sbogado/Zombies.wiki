@@ -46,11 +46,3 @@ La manera en que un Player sabe cuando cambiar de un PlayerLevel a su siguiente 
 
 ![custom update player service](https://cloud.githubusercontent.com/assets/3923762/26023927/55c225aa-379d-11e7-9f11-7e080f3db069.png)
 
-
-## Arquitectura de Misión
-
-Hasta el momento las misiones se representaban con una clase llamada "Mission", ésta contenía la lógica de los diferentes tipos de misiones existentes. Ahora se ha migrado a una jerarquía con forma de "Composite".
-La idea de esto es poder generar misiones compuestas por varios tipos de misiones particulares para poder jugar con los objetivos a lograr.
-
-![composite mission](https://cloud.githubusercontent.com/assets/3923762/25934206/dc49fece-35f2-11e7-87a1-cf7dc656ec6d.png)
-
