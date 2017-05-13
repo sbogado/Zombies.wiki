@@ -67,5 +67,6 @@ Lo mismo para el caso de dialog-registration.xhtml solo que se llama al controla
 
 ## Diagrama User Interface
 
-![arquitectura web](https://cloud.githubusercontent.com/assets/3923762/25786801/26de697c-3371-11e7-94f4-4cdba59d403c.png)
+![arquitectura web](https://cloud.githubusercontent.com/assets/3923762/26024060/cb8bb1be-379f-11e7-974b-c022ff7ee4a1.png)
+
 
