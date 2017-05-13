@@ -27,6 +27,13 @@ Para eso se usa un "Validator" propio de Primefaces, el cual se debe llamar de l
 
 Al seleccionar misiones ahora te muestra si ya has completado esa misión con ese usuario.
 
+## Mejora de Habilidades del Personaje
+
+Se agregó una nueva funcionalidad que permite al usuario usar los puntos ganados por subir de nivel de habilidad. Estos puntos se pueden distribuir en diferentes características como la puntería o la velocidad de movimiento. Estas características mejoradas se verán directamente reflejadas dentro del juego en su próxima misión.
+Para lograr esto se extendió un poco mas la clase "Player" con características y un dato llamado "skillPoints" que representa la cantidad de puntos restantes de habilidad para distribuir.
+Los puntos que consigue el personaje están ligados al nivel que alcanza y para llegar a un nuevo nivel necesita adquirir experiencia matando monstruos, la cual también está ligada a cada nivel en particular.
+Que esté ligado significa que el propio nivel decidirá cuánta experiencia o cuántos puntos de habilidad de consiguen.
+
 ## Arquitectura de Misión
 
 Hasta el momento las misiones se representaban con una clase llamada "Mission", ésta contenía la lógica de los diferentes tipos de misiones existentes. Ahora se ha migrado a una jerarquía con forma de "Composite".
