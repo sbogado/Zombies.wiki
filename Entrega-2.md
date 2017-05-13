@@ -33,6 +33,7 @@ La relación entre ellos está armada de la siguiente manera:
 * Player conoce muchos PlayerMission
 * PlayerMission conoce a una Mission.
 
+![playermission](https://cloud.githubusercontent.com/assets/3923762/26024128/dc3803e4-37a1-11e7-8df5-8a7b41b7ed7a.png)
 
 
 ## Mejora de Habilidades del Personaje
