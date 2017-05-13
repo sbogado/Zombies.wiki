@@ -30,8 +30,8 @@ Para esto se implementó una nueva clase intermedia a Player y Mission llamada P
 Esto se hizo para relacionar un jugador con una misión y, además, se aprovechó para guardar el estado
 entre ellos.
 La relación entre ellos está armada de la siguiente manera:
--Player conoce muchos PlayerMission
--PlayerMission conoce a una Mission.
+* Player conoce muchos PlayerMission
+* PlayerMission conoce a una Mission.
 
 
 
