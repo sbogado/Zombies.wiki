@@ -30,3 +30,23 @@ Las acciones disponibles son:
 * P - Da la posibilidad de generar puntos de habitación a otra habitación.
 * B - Da la posibilidad de generar barricadas.
 * M - Da la posibilidad de generar "Spot" de monstruos.
+
+* ESC - se vuelve al estado del jugador como  cuando se inició el editor.
+
+Dentro de estos "estados" del jugador también se puede guardar el escenario.
+
+### Habitaciones
+
+Al generar el editor de escenarios surgió la "casi obligación" de cambiar la manera en que el personaje tenía delimitado su territorio. Anteriormente el jugador podía moverse hasta que una pared se lo impida, la cual requería que se generen al menos cuatro paredes por habitación ( más si la habitación tenía salidas lo que hacía que se dividiera la pared de la salida en dos).
+    A su vez, los monstruos que persiguen al personaje se basan en qué habitación están ubicados y en cual está el personaje. Una vez sabido esto, buscan el camino entre las dos habitaciones y lo recorren.
+Si podemos hacer que el personaje no "se meta" dentro de una pared también podemos hacer que no salga.
+Ahora los límites del personaje están atados a los de las habitaciones que lo contienen. Los monstruos usan estas mismas habitaciones para su búsqueda. Se redujeron detecciones de "colisiones" contra objetos.
+
+Para crear una habitación solo se necesitarán dos "clicks" del botón Izquierdo sobre dos puntos del escenario.
+Hay que tener en cuenta de "unir" las habitaciones ya que el personaje no podrá avanzar de una a otra.
+
+**Al terminar se generará una instancia de la clase Room**.
+
+### Puntos de Habitación
+
+Cada hab
