@@ -49,4 +49,12 @@ Hay que tener en cuenta de "unir" las habitaciones ya que el personaje no podrá
 
 ### Puntos de Habitación
 
-Cada hab
+Cada habitación contendrá o no puntos hacia otra habitación, entendiendo como puntos a coordenadas X e Y del escenario.
+Estos puntos se usarán por los monstruos para ir de una habitación a otra. Básicamente, es el algoritmo de búsqueda de jugador que poseen.
+
+Para generar estos puntos primero se deberá seleccionar dos habitaciones usando "clicks" izquierdo del mouse. Luego usando el mismo botón se podrán seleccionar puntos en cualquier lugar del escenario. Cabe destacar que un monstruo usará los puntos en el orden en el que los seleccionamos.
+Usando la tecla **BACKSPACE** podremos deshacer selecciones de puntos y habitaciones.  
+
+**Al terminar se generará una instancia de la clase PointsToRoom dentro de la instancia de Room que seleccionamos.**
+
+###
