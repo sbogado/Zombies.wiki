@@ -23,7 +23,8 @@ Este personaje ahora tiene diferentes opciones de "juego" relacionados a interac
 * CTRL + S - Se guarda el escenario generado hasta el momento.
 * CTRL + Z - Se deshace el último componente generado.
 * Click Derecho del Mouse - Con éste se abre un pequeño menú el cual nos indicará que teclas presionar para realizar diferentes acciones. Estas acciones son las que generan diferentes componentes dentro del escenario.
-Al seleccionar una opción, el jugador cambiará automáticamente de posibles acciones a realizar.
+Al seleccionar una opción, el jugador cambiará automáticamente de posibles acciones a realizar como un Strategy.
+Las estrategias son clases que extienden de "KeyController", entonces el jugador va cambiando de "KeyController" según se desee. 
 Las acciones disponibles son: 
 
 * H - Da la posibilidad de generar una habitación.
