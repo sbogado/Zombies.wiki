@@ -57,4 +57,23 @@ Usando la tecla **BACKSPACE** podremos deshacer selecciones de puntos y habitaci
 
 **Al terminar se generará una instancia de la clase PointsToRoom dentro de la instancia de Room que seleccionamos.**
 
-###
+### Barricadas
+
+Las barricadas siguen siendo las mismas de siempre. En este editor se podrá cambiar de "Barricada Frontal" a "Barricada Lateral" presionando "clicks" izquierdo del mouse siendo "Horizontal" y "Vertical" respectivamente.
+Para ubicar definitivamente la barricada se presionara la tecla ENTER.
+
+**Al terminar se generará una instancia de la clase FrontBarricada y SideBarricade.**
+
+### Spot de Monstruo
+
+Al comenzar cada juego se puede observar que los monstruos vienen desde diferentes direcciones. Estas ubicaciones están representadas ahora por Spots los  cuales indican el punto de "partida" de un monstruo y el puntos donde comenzará a atacar (si este punto no está contenido dentro de una habitación el monstruo no sabrá cómo encontrar al jugador).
+
+Para generarlo solamente hacen faltan dos "clicks" izquierdo del Mouse sobre los puntos de inicio y ataque.
+
+**Al terminar se generará una instancia de la clase MonsterSpot.**
+
+### Escenario
+
+Una vez tengamos todos nuestros componentes en escena y presionamos las teclas de guardado, se generará un escenario conteniendo a todos ellos. 
+
+**Al terminar se generará una instancia de la clase Stage.**
