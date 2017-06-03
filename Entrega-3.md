@@ -8,6 +8,10 @@
 
 Se ha cambiado levemente la manera en que se muestra el panel de distribución de puntos de habilidad del jugador
 
+## Juego con escenario cambiado
+
+El jugador verá reflejado nuestros cambios desde el editor de escenario en su juego.
+
 ## Edición de escenario
 
 Se agregó un botón al lado del botón de "Jugar" llamado "Editor de Mapa".
