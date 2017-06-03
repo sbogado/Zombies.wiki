@@ -78,3 +78,5 @@ Para generarlo solamente hacen faltan dos "clicks" izquierdo del Mouse sobre los
 Una vez tengamos todos nuestros componentes en escena y presionamos las teclas de guardado, se generará un escenario conteniendo a todos ellos. 
 
 **Al terminar se generará una instancia de la clase Stage.**
+
+![stage diagrama clase](https://cloud.githubusercontent.com/assets/3923762/26749087/2dcc8c40-47db-11e7-9ce0-f1aef6da7dca.png)
