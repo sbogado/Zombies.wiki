@@ -24,6 +24,18 @@ Se agregaron cambios visuales en la parte "web" del juego ( Color de Botones, Im
 
 * Al cerrar de alguna manera la ventana de juego, se refrescará automáticamente la parte web. 
 
+* Se agregó un pequeño diálogo de confirmación antes de entrar a jugar cada misión. De esta manera se puede controlar un poco si se está por jugar la misión que se desea.
+
+## Mapa
+
+* Se agregó un nuevo mapita ( muy casero ) en donde se puede ver en funcionamiento el editor de escenarios, ya que se venía usando siempre la misma foto de fondo como ejemplo para ediciónes.
+
+## Mision
+
+* Se agregó una relación de pertenencia de un Stage a una Mission para poder tener diferentes escenarios por misión.
+
+
+
 
 
 
