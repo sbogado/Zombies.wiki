@@ -34,6 +34,7 @@ Se agregaron cambios visuales en la parte "web" del juego ( Color de Botones, Im
 
 * Se agregó una relación de pertenencia de un Stage a una Mission para poder tener diferentes escenarios por misión.
 
+![mission stage](https://user-images.githubusercontent.com/3923762/27498415-3d83357a-5835-11e7-95b8-023a31bb34de.png)
 
 
 
