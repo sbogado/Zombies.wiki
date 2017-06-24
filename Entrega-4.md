@@ -8,7 +8,7 @@
 
 Se agregaron cambios visuales en la parte "web" del juego ( Color de Botones, Imagen de Fondo, Color de Paneles...).
 
-## Edición de Escenário
+## Edición de Escenario
 
 * Ahora se pueden seleccionar componentes con un click y eliminarlos con la tecla SUPR mientras se está en el modo "explorador" del editor.
 
